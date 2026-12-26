@@ -60,9 +60,14 @@ class Result:
     fake_looked_up: float | None = None      # share where sales were above baseline
     fake_beat_real: float | None = None      # share with a lift at least this big
     false_alarm_rate: float | None = None
+    code: str = ""                           # why there is no verdict, for the app
+    baseline_daily: dict = field(default_factory=dict, repr=False)   # date -> normal units
+    fake_lifts: list = field(default_factory=list, repr=False)
 
     def to_dict(self) -> dict:
-        return asdict(self)
+        d = asdict(self)
+        del d["baseline_daily"], d["fake_lifts"]
+        return d
 
 
 def _dates(values) -> pd.DatetimeIndex:
@@ -219,14 +224,14 @@ def analyze(sales: pd.DataFrame, promo: Promo, other_promos=(), unusual_days=(),
     s0 = day.index.get_loc(start)
     window = slice(s0, s0 + length)
 
-    def unknown(reason, **kw):
-        return Result(UNKNOWN, [reason], warnings, **kw)
+    def unknown(code, reason, **kw):
+        return Result(UNKNOWN, [reason], warnings, code=code, **kw)
 
     if np.isnan(y[window]).any():
-        return unknown("Sales are missing for some days during or right after the promotion.")
+        return unknown("missing_days", "Sales are missing for some days during or right after the promotion.")
     actual, base = _window_sums(y, clean, np.array([s0]), length)
     if np.isnan(base).any():
-        return unknown(f"Not enough normal weeks before the promotion (need {MIN_BASELINE_WEEKS} in the last {LOOKBACK_WEEKS}).")
+        return unknown("no_baseline", f"Not enough normal weeks before the promotion (need {MIN_BASELINE_WEEKS} in the last {LOOKBACK_WEEKS}).")
     u_promo, u_after = actual[0, :n_promo].sum(), actual[0, n_promo:].sum()
     b_promo, b_after = base[0, :n_promo].sum(), base[0, n_promo:].sum()
 
@@ -255,21 +260,23 @@ def analyze(sales: pd.DataFrame, promo: Promo, other_promos=(), unusual_days=(),
     be = ((b_promo * m_reg + promo.fixed_cost) / m_promo / b_promo - 1) if m_promo > 0 and b_promo else None
     facts = dict(units_promo=float(u_promo), baseline_promo=float(b_promo), sales_lift=lift,
                  units_after=float(u_after), baseline_after=float(b_after), regular_price=reg,
-                 promo_price=pp, profit=float(earned - b_all * m_reg), breakeven_lift=be)
+                 promo_price=pp, profit=float(earned - b_all * m_reg), breakeven_lift=be,
+                 baseline_daily={d.date().isoformat(): float(v) for d, v in zip(day.index[window], base[0])})
     if b_all < MIN_BASELINE_UNITS:
-        return unknown("Normal sales are too low to separate a real effect from chance.", **facts)
+        return unknown("low_volume", "Normal sales are too low to separate a real effect from chance.", **facts)
 
     # Range for the promotion days alone, then for promotion plus aftermath
     during = _fakes(y, clean, n_promo, confidence)
     full = _fakes(y, clean, length, confidence) if post else during
     facts.update(fake_promos=during.count, fake_promos_independent=during.independent)
     if during.independent < MIN_FAKE_PROMOS:
-        return unknown(f"Only {during.independent} separate no-promotion periods to test on; at least {MIN_FAKE_PROMOS} are needed. "
+        return unknown("short_history", f"Only {during.independent} separate no-promotion periods to test on; at least {MIN_FAKE_PROMOS} are needed. "
                        "Add more sales history.", **facts)
     earned_during = u_promo * m_promo - promo.fixed_cost
     d_low, d_high = (float(earned_during - b_promo * np.exp(e) * m_reg) for e in (during.hi, during.lo))
     facts.update(
         profit_during=float(earned_during - b_promo * m_reg), profit_during_low=d_low, profit_during_high=d_high,
+        fake_lifts=[float(v) for v in np.expm1(during.errors)],
         fake_looked_up=float((during.errors > 0).mean()),
         fake_beat_real=float((during.errors >= _log_ratio(u_promo, b_promo)).mean()),
         false_alarm_rate=during.false_alarms, confidence=during.confidence)
@@ -282,14 +289,15 @@ def analyze(sales: pd.DataFrame, promo: Promo, other_promos=(), unusual_days=(),
             facts["lift_to_prove_win"] = float(need / b_promo - 1)
 
     if odd[window].any():
-        return unknown("The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.", **facts)
+        return unknown("unusual", "The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.", **facts)
     rates = [f.false_alarms for f in (during, full) if f.false_alarms is not None]
     if rates and max(rates) > MAX_FALSE_ALARM:
-        return unknown(f"The method found an effect in {max(rates):.0%} of fake promotions, where there was none. "
+        return unknown("distrusted", f"The method found an effect in {max(rates):.0%} of fake promotions, where there was none. "
                        "It cannot be trusted on this data.", **facts)
 
     # Stock-up buying can only make the result worse, so a loss that is already
     # clear on the promotion days stands. A win must also survive the aftermath.
+    code = ""
     if d_high < 0 and facts["profit"] < 0:
         verdict, why = LOST, "The loss is already clear on the promotion days."
     elif has_full and p_high < 0:
@@ -297,7 +305,9 @@ def analyze(sales: pd.DataFrame, promo: Promo, other_promos=(), unusual_days=(),
     elif has_full and p_low > 0 and d_low > 0:
         verdict, why = MADE, "Even the low end of the profit range is above zero, counting the days after."
     elif not has_full:
+        code = "no_after"
         verdict, why = UNKNOWN, "No clear loss on the promotion days, and too little history to check the days after."
     else:
+        code = "range"
         verdict, why = UNKNOWN, "The profit range includes both a gain and a loss."
-    return Result(verdict, [why], warnings, **facts)
+    return Result(verdict, [why], warnings, code=code, **facts)

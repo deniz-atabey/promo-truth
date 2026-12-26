@@ -1,7 +1,7 @@
 """Test the engine on a year of real grocery sales (Complete Journey, 2017, CC0).
 
     git clone --depth 1 https://github.com/bradleyboehmke/completejourney
-    pip install -r requirements-validation.txt
+    pip install -r requirements-dev.txt
     python -m validation.real_data completejourney/data
 
 The rules below were fixed before looking at any result.
@@ -12,10 +12,9 @@ from collections import Counter
 from multiprocessing import Pool
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
-from promo_truth import LOST, MADE, UNKNOWN, Promo, analyze
+from promo_truth import MADE, UNKNOWN, Promo, analyze
 
 MIN_DAYS_SOLD = 250          # out of 365
 MIN_UNITS_PER_WEEK = 35

@@ -4,6 +4,8 @@
 
 Give it daily sales, the promotion dates and the unit cost. It answers **MADE MONEY**, **LOST MONEY** or **CAN'T TELL**, with a profit range.
 
+![The app judging a real milk promotion](docs/app.png)
+
 ![Sales in 869 ordinary weeks compared with normal](docs/fake_promos.png)
 
 ## The fake-promotion test
@@ -14,19 +16,27 @@ Before judging your promotion, the tool runs the same calculation on every stret
 
 ```bash
 pip install -r requirements.txt
-python -m promo_truth data/sample/simulated_sales.csv --start 2025-12-08 --end 2025-12-14 --cost 70
+streamlit run app.py
 ```
 
-The sample file is **simulated**, not real sales.
+Upload a CSV or Excel export, check the columns, pick one of the price cuts the app finds, and enter the unit cost. The result can be downloaded as a PDF or as an Excel file with live formulas. Uploaded files stay in memory and the app does not save them.
+
+When the answer is CAN'T TELL, the app lists what would settle it.
+
+The app opens on a **real** milk promotion (with an assumed margin) and includes a **simulated** win. The same engine runs from the command line:
+
+```bash
+python -m promo_truth data/sample/simulated_loss.csv --start 2025-12-08 --end 2025-12-14 --cost 70
+```
 
 | Column | Required | Notes |
 |---|---|---|
-| `date` | yes | daily |
+| `date` | yes | one row per sale or per day |
 | `units` | yes | returns handled separately |
 | `price` | no | otherwise use `--regular-price` and `--promo-price` |
 | `sku` | no | one product is judged at a time |
 
-Use `--unusual` for holidays and stockouts, `--other-promo` for other promotions, and `--missing-as-zero` if days without sales are left out of your export. Use the same VAT basis for prices and costs.
+The app also accepts total sales instead of a unit price, other column names, and comma decimals. On the command line, use `--unusual` for holidays and stockouts, `--other-promo` for other promotions, and `--missing-as-zero` if days without sales are left out of your export. Use the same VAT basis for prices and costs.
 
 ## How the verdict is reached
 
@@ -101,5 +111,6 @@ Steps to reproduce are at the top of `validation/real_data.py`.
 ## Tests
 
 ```bash
+pip install -r requirements-dev.txt
 python -m pytest
 ```

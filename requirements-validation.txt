@@ -1,2 +1,0 @@
-pyreadr>=0.5
-matplotlib>=3.8
