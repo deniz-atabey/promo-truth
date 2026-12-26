@@ -1,0 +1,279 @@
+product,name,start,end,verdict_20%,verdict_30%,lift,discount,breakeven,reason,verdict_40%
+1004906,POTATOES RUSSET (BULK&BAG),2017-01-16,2017-01-22,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1004906,POTATOES RUSSET (BULK&BAG),2017-03-27,2017-04-02,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1004906,POTATOES RUSSET (BULK&BAG),2017-09-11,2017-09-17,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1004906,POTATOES RUSSET (BULK&BAG),2017-10-30,2017-11-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1005186,SALAD BAR FRESH FRUIT,2017-01-23,2017-01-29,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1005186,SALAD BAR FRESH FRUIT,2017-02-20,2017-02-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1005186,SALAD BAR FRESH FRUIT,2017-05-15,2017-05-21,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1005186,SALAD BAR FRESH FRUIT,2017-06-05,2017-06-11,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1005186,SALAD BAR FRESH FRUIT,2017-07-17,2017-07-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1005186,SALAD BAR FRESH FRUIT,2017-10-09,2017-10-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1005186,SALAD BAR FRESH FRUIT,2017-11-06,2017-11-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1005186,SALAD BAR FRESH FRUIT,2017-12-11,2017-12-17,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1013321,BEANS GREEN: FS/WHL/CUT,2017-04-17,2017-04-30,CAN'T TELL,CAN'T TELL,0.5480000000000003,0.2196479313917583,2.7335690940659725,Only 4 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1022003,CONDENSED SOUP,2017-10-02,2017-10-15,CAN'T TELL,CAN'T TELL,-0.0717488789237668,0.11286780851998224,0.6031448016897425,Only 9 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1029743,FLUID MILK WHITE ONLY,2017-02-06,2017-02-12,LOST MONEY,LOST MONEY,0.9473684210526316,0.31471616809485614,,The loss is already clear on the promotion days.,LOST MONEY
+1029743,FLUID MILK WHITE ONLY,2017-04-17,2017-04-23,LOST MONEY,LOST MONEY,1.0723453908984828,0.3249260828876792,,The loss is already clear on the promotion days.,LOST MONEY
+1029743,FLUID MILK WHITE ONLY,2017-10-30,2017-11-12,CAN'T TELL,CAN'T TELL,1.0115789473684211,0.25740766283043004,6.043520500075642,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1029743,FLUID MILK WHITE ONLY,2017-11-27,2017-12-03,LOST MONEY,LOST MONEY,1.0210526315789474,0.24344861904037307,4.304910241081025,The loss is already clear on the promotion days.,CAN'T TELL
+1044078,LEAN,2017-01-09,2017-01-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-02-06,2017-02-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-02-27,2017-03-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-04-17,2017-04-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-08-21,2017-08-27,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-09-11,2017-09-17,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-09-25,2017-10-01,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-11-06,2017-11-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1044078,LEAN,2017-12-04,2017-12-10,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1053690,SFT DRNK 2 LITER BTL CARB INCL,2017-02-27,2017-03-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1053690,SFT DRNK 2 LITER BTL CARB INCL,2017-03-27,2017-04-02,CAN'T TELL,CAN'T TELL,2.974358974358974,0.34167573449401534,,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1053690,SFT DRNK 2 LITER BTL CARB INCL,2017-06-05,2017-06-11,CAN'T TELL,CAN'T TELL,2.7340425531914896,0.24812030075187974,4.782608695652171,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1053690,SFT DRNK 2 LITER BTL CARB INCL,2017-08-21,2017-08-27,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-01-16,2017-01-22,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-02-20,2017-02-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-04-17,2017-04-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-05-01,2017-05-07,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-05-15,2017-05-21,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-06-12,2017-06-25,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-07-31,2017-08-06,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-08-14,2017-08-20,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-09-18,2017-09-24,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-10-02,2017-10-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1058997,FLUID MILK WHITE ONLY,2017-10-30,2017-11-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1065593,TOILET TISSUE,2017-05-01,2017-05-07,CAN'T TELL,CAN'T TELL,1.3550000000000004,0.11999999999999988,0.6666666666666654,The profit range includes both a gain and a loss.,CAN'T TELL
+1070820,FLUID MILK WHITE ONLY,2017-02-06,2017-02-12,LOST MONEY,LOST MONEY,0.7889447236180904,0.3160932214797777,,The loss is already clear on the promotion days.,LOST MONEY
+1070820,FLUID MILK WHITE ONLY,2017-04-17,2017-04-23,LOST MONEY,LOST MONEY,1.6564885496183201,0.3371836078746484,,The loss is already clear on the promotion days.,LOST MONEY
+1070820,FLUID MILK WHITE ONLY,2017-10-30,2017-11-12,CAN'T TELL,CAN'T TELL,0.8600000000000001,0.2507395407803916,5.090077209036324,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1080414,CANDY BARS (SINGLES)(INCLUDING,2017-06-12,2017-06-18,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1080414,CANDY BARS (SINGLES)(INCLUDING,2017-07-24,2017-07-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1081177,TOMATOES VINE RIPE BULK,2017-02-13,2017-02-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1081177,TOMATOES VINE RIPE BULK,2017-03-06,2017-03-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1081177,TOMATOES VINE RIPE BULK,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1081177,TOMATOES VINE RIPE BULK,2017-08-07,2017-08-20,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1081177,TOMATOES VINE RIPE BULK,2017-10-16,2017-10-22,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1081177,TOMATOES VINE RIPE BULK,2017-11-27,2017-12-03,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1082185,BANANAS,2017-05-08,2017-05-14,LOST MONEY,LOST MONEY,0.18865107018417104,0.19502149275420144,1.8577278137283333,The loss is already clear on the promotion days.,LOST MONEY
+1082185,BANANAS,2017-06-12,2017-06-25,CAN'T TELL,CAN'T TELL,0.19518314099347722,0.23083768928611292,3.3376225707820835,Only 6 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1082185,BANANAS,2017-08-14,2017-08-20,LOST MONEY,LOST MONEY,0.20670391061452498,0.20606074350178116,2.1935530595314887,The loss is already clear on the promotion days.,LOST MONEY
+1082185,BANANAS,2017-09-18,2017-10-01,CAN'T TELL,CAN'T TELL,0.12691131498470942,0.22069220941546508,2.782730521035347,Only 6 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1082185,BANANAS,2017-10-16,2017-10-22,LOST MONEY,LOST MONEY,0.1811505507955935,0.2867042512079814,21.563603200752944,The loss is already clear on the promotion days.,LOST MONEY
+1092026,SFT DRNK 2 LITER BTL CARB INCL,2017-01-16,2017-01-22,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1092026,SFT DRNK 2 LITER BTL CARB INCL,2017-02-27,2017-03-05,LOST MONEY,LOST MONEY,4.476190476190476,0.3413721413721412,,The loss is already clear on the promotion days.,CAN'T TELL
+1092026,SFT DRNK 2 LITER BTL CARB INCL,2017-03-20,2017-04-02,CAN'T TELL,CAN'T TELL,1.5853658536585367,0.2947711136390381,56.37359339834773,Only 4 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1092026,SFT DRNK 2 LITER BTL CARB INCL,2017-06-19,2017-06-25,CAN'T TELL,CAN'T TELL,1.7401574803149606,0.24812030075187974,4.78260869565217,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+1092026,SFT DRNK 2 LITER BTL CARB INCL,2017-10-23,2017-10-29,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1096036,IWS SINGLE CHEESE,2017-03-06,2017-03-12,CAN'T TELL,CAN'T TELL,0.0,0.16385122339216718,1.2034718744783826,Only 10 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1096036,IWS SINGLE CHEESE,2017-04-17,2017-04-30,CAN'T TELL,CAN'T TELL,0.29276315789473695,0.2446864241879957,4.423623325666343,Only 3 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1096036,IWS SINGLE CHEESE,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1096036,IWS SINGLE CHEESE,2017-10-23,2017-10-29,CAN'T TELL,CAN'T TELL,0.028368794326241176,0.21111231218246673,2.375045603794231,Only 10 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1096036,IWS SINGLE CHEESE,2017-12-11,2017-12-17,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1098066,HOT DOG BUNS,2017-10-23,2017-10-29,CAN'T TELL,CAN'T TELL,0.27762803234501354,0.13159328632035816,0.7814016641325034,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+1098066,HOT DOG BUNS,2017-11-06,2017-11-12,CAN'T TELL,CAN'T TELL,-0.013477088948786964,0.11371803605007369,0.610461869945937,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+1106523,FLUID MILK WHITE ONLY,2017-02-06,2017-02-12,LOST MONEY,LOST MONEY,0.5456310679611651,0.3115027482607313,,The loss is already clear on the promotion days.,LOST MONEY
+1106523,FLUID MILK WHITE ONLY,2017-04-17,2017-04-23,LOST MONEY,LOST MONEY,0.8075709779179809,0.33788538653733724,,The loss is already clear on the promotion days.,LOST MONEY
+1106523,FLUID MILK WHITE ONLY,2017-10-30,2017-11-12,CAN'T TELL,CAN'T TELL,1.0483383685800605,0.26783952032064484,8.328219074809978,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1106523,FLUID MILK WHITE ONLY,2017-11-27,2017-12-03,LOST MONEY,LOST MONEY,0.7220543806646524,0.2504689507892808,5.056806887407411,The loss is already clear on the promotion days.,CAN'T TELL
+1126899,FLUID MILK WHITE ONLY,2017-02-06,2017-02-12,LOST MONEY,LOST MONEY,0.7587548638132295,0.3260041916597247,,The loss is already clear on the promotion days.,LOST MONEY
+1126899,FLUID MILK WHITE ONLY,2017-04-17,2017-04-23,LOST MONEY,LOST MONEY,0.9687500000000002,0.35462803830100675,,The loss is already clear on the promotion days.,LOST MONEY
+1126899,FLUID MILK WHITE ONLY,2017-10-30,2017-11-12,CAN'T TELL,CAN'T TELL,0.9279538904899136,0.27921663507058914,13.434621199162276,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+1126899,FLUID MILK WHITE ONLY,2017-11-27,2017-12-03,LOST MONEY,LOST MONEY,1.1440922190201728,0.2619173066628372,6.877594090942257,The loss is already clear on the promotion days.,CAN'T TELL
+1127831,STRAWBERRIES,2017-02-13,2017-02-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1127831,STRAWBERRIES,2017-03-06,2017-03-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1127831,STRAWBERRIES,2017-03-20,2017-04-02,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1127831,STRAWBERRIES,2017-04-24,2017-04-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1127831,STRAWBERRIES,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-02-20,2017-02-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-03-06,2017-03-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-03-20,2017-03-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-05-01,2017-05-07,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-05-15,2017-05-21,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-06-12,2017-06-25,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-07-31,2017-08-06,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-08-14,2017-08-20,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-09-18,2017-09-24,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+1133018,FLUID MILK WHITE ONLY,2017-10-02,2017-10-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-01-09,2017-01-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-01-23,2017-02-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-02-13,2017-02-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-02-27,2017-03-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-03-13,2017-03-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-04-24,2017-04-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-05-08,2017-05-14,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-07-24,2017-07-30,CAN'T TELL,CAN'T TELL,1.2446043165467624,0.2629487179487179,7.096885813148766,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+5569230,SOFT DRINKS 12/18&15PK CAN CAR,2017-09-25,2017-10-01,CAN'T TELL,CAN'T TELL,1.7651006711409396,0.31264916467780435,,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-01-09,2017-01-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-01-23,2017-02-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-02-13,2017-02-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-02-27,2017-03-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-03-13,2017-03-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-04-24,2017-04-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-05-08,2017-05-14,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-07-24,2017-07-30,CAN'T TELL,CAN'T TELL,2.5076923076923077,0.267719298245614,8.293478260869552,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+5569471,SOFT DRINKS 12/18&15PK CAN CAR,2017-09-25,2017-10-01,CAN'T TELL,CAN'T TELL,1.7586206896551726,0.31264916467780435,,Only 11 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+8090521,SOFT DRINKS 12/18&15PK CAN CAR,2017-01-23,2017-02-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+8090521,SOFT DRINKS 12/18&15PK CAN CAR,2017-03-13,2017-03-19,LOST MONEY,CAN'T TELL,2.3881578947368425,0.2506743930462584,5.082033623658098,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+8090521,SOFT DRINKS 12/18&15PK CAN CAR,2017-10-16,2017-10-22,LOST MONEY,CAN'T TELL,2.4576271186440675,0.27371323529411773,10.412587412587431,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+8090537,SOFT DRINKS 12/18&15PK CAN CAR,2017-01-23,2017-02-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+8090537,SOFT DRINKS 12/18&15PK CAN CAR,2017-03-13,2017-03-19,LOST MONEY,CAN'T TELL,2.21875,0.25044091710758376,5.053380782918143,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+8090537,SOFT DRINKS 12/18&15PK CAN CAR,2017-10-16,2017-10-22,LOST MONEY,CAN'T TELL,3.5348837209302326,0.28,13.999999999999991,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+820165,ORANGES NAVELS ALL,2017-11-27,2017-12-03,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+826249,HAMBURGER BUNS,2017-03-06,2017-03-12,CAN'T TELL,CAN'T TELL,0.5241157556270095,0.10502440111737654,0.5386540763011161,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+826249,HAMBURGER BUNS,2017-10-23,2017-10-29,LOST MONEY,CAN'T TELL,-0.03076923076923077,0.10979885587746818,0.5772775783448139,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+826249,HAMBURGER BUNS,2017-11-06,2017-11-12,CAN'T TELL,CAN'T TELL,0.12307692307692308,0.11599291486306607,0.6303720032125217,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+833715,RAMEN NOODLES/RAMEN CUPS,2017-01-30,2017-02-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+833715,RAMEN NOODLES/RAMEN CUPS,2017-08-14,2017-08-20,LOST MONEY,LOST MONEY,7.222222222222221,0.3972602739726028,,The loss is already clear on the promotion days.,LOST MONEY
+834484,ONIONS OTHER,2017-08-07,2017-08-13,LOST MONEY,LOST MONEY,-0.2265625,0.11999999999999988,0.6666666666666654,The loss is already clear on the promotion days.,LOST MONEY
+840361,EGGS - LARGE,2017-06-12,2017-06-18,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+840361,EGGS - LARGE,2017-08-14,2017-08-20,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+840361,EGGS - LARGE,2017-09-25,2017-10-01,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+840361,EGGS - LARGE,2017-11-06,2017-11-12,CAN'T TELL,CAN'T TELL,0.36443148688046634,0.12664903089717672,0.7305931518736111,Only 8 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+844165,SFT DRNK 2 LITER BTL CARB INCL,2017-01-16,2017-01-22,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+844165,SFT DRNK 2 LITER BTL CARB INCL,2017-02-27,2017-03-05,LOST MONEY,LOST MONEY,2.5789473684210527,0.34114583333333326,,The loss is already clear on the promotion days.,CAN'T TELL
+844165,SFT DRNK 2 LITER BTL CARB INCL,2017-03-20,2017-04-02,CAN'T TELL,CAN'T TELL,1.8018867924528301,0.30069087466453837,,Only 4 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+844165,SFT DRNK 2 LITER BTL CARB INCL,2017-06-19,2017-06-25,CAN'T TELL,CAN'T TELL,1.3272727272727276,0.24812030075187974,4.78260869565217,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+844165,SFT DRNK 2 LITER BTL CARB INCL,2017-10-23,2017-10-29,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+844179,PRIMAL,2017-03-20,2017-03-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+844179,PRIMAL,2017-04-17,2017-04-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+844179,PRIMAL,2017-06-12,2017-06-25,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+844179,PRIMAL,2017-07-10,2017-07-16,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+844179,PRIMAL,2017-08-14,2017-08-27,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+844179,PRIMAL,2017-10-30,2017-11-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+847270,LEMONS,2017-03-13,2017-03-19,LOST MONEY,LOST MONEY,0.6379310344827587,0.5536842105263158,,The loss is already clear on the promotion days.,LOST MONEY
+849843,MAINSTREAM WHEAT/MULTIGRAIN BR,2017-02-06,2017-02-12,LOST MONEY,CAN'T TELL,0.16326530612244894,0.11953959893525734,0.6624145697890298,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+849843,MAINSTREAM WHEAT/MULTIGRAIN BR,2017-03-06,2017-03-12,LOST MONEY,CAN'T TELL,0.35616438356164415,0.11510275609367537,0.6225228330174049,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+849843,MAINSTREAM WHEAT/MULTIGRAIN BR,2017-03-27,2017-04-02,CAN'T TELL,CAN'T TELL,0.5584415584415585,0.10374748490945684,0.5286428296808927,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+849843,MAINSTREAM WHEAT/MULTIGRAIN BR,2017-06-05,2017-06-11,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+849843,MAINSTREAM WHEAT/MULTIGRAIN BR,2017-07-24,2017-07-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+849843,MAINSTREAM WHEAT/MULTIGRAIN BR,2017-10-30,2017-11-05,CAN'T TELL,CAN'T TELL,0.6524064171122994,0.10301152995908902,0.5229317733047791,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+849843,MAINSTREAM WHEAT/MULTIGRAIN BR,2017-11-27,2017-12-03,LOST MONEY,CAN'T TELL,0.3796791443850267,0.11491283600748725,0.62085794351539,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+854852,TOMATOES HOTHOUSE ON THE VINE,2017-02-13,2017-02-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+854852,TOMATOES HOTHOUSE ON THE VINE,2017-03-13,2017-03-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+854852,TOMATOES HOTHOUSE ON THE VINE,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,1.7999999999999998,0.4510618992857369,,Only 0 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+854852,TOMATOES HOTHOUSE ON THE VINE,2017-09-25,2017-10-01,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+854852,TOMATOES HOTHOUSE ON THE VINE,2017-11-06,2017-11-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+854852,TOMATOES HOTHOUSE ON THE VINE,2017-11-27,2017-12-10,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+859075,SHREDDED CHEESE,2017-04-17,2017-04-30,CAN'T TELL,CAN'T TELL,0.7105263157894737,0.22124196829617093,2.80913531623232,Only 2 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+859075,SHREDDED CHEESE,2017-06-19,2017-06-25,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+860776,CUCUMBERS,2017-06-05,2017-06-11,LOST MONEY,LOST MONEY,0.6496674057649667,0.2753623188405796,11.176470588235246,The loss is already clear on the promotion days.,LOST MONEY
+860776,CUCUMBERS,2017-12-11,2017-12-17,CAN'T TELL,CAN'T TELL,0.5988023952095809,0.3670886075949368,,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-01-16,2017-01-22,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-02-20,2017-02-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-03-06,2017-03-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-03-20,2017-03-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-04-17,2017-04-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-05-01,2017-05-07,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-05-15,2017-05-21,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-06-12,2017-06-25,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-07-31,2017-08-06,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-08-14,2017-08-20,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-09-18,2017-09-24,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-10-02,2017-10-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+862349,FLUID MILK WHITE ONLY,2017-10-30,2017-11-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+866211,GRAPES WHITE,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+866211,GRAPES WHITE,2017-04-17,2017-04-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+866211,GRAPES WHITE,2017-05-01,2017-05-07,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+866227,SW GDS:DONUTS,2017-03-06,2017-03-12,LOST MONEY,LOST MONEY,0.46475770925110127,0.33172932330827076,,The loss is already clear on the promotion days.,LOST MONEY
+866227,SW GDS:DONUTS,2017-06-05,2017-06-11,LOST MONEY,LOST MONEY,0.734375,0.3312162162162162,,The loss is already clear on the promotion days.,LOST MONEY
+878996,GRAPES RED,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+878996,GRAPES RED,2017-04-17,2017-04-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+878996,GRAPES RED,2017-08-07,2017-08-13,CAN'T TELL,CAN'T TELL,2.609271523178808,0.3611064042668217,,Only 2 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+878996,GRAPES RED,2017-08-21,2017-08-27,CAN'T TELL,CAN'T TELL,1.1208053691275168,0.2878057004171698,23.601658993387712,Only 2 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+878996,GRAPES RED,2017-09-25,2017-10-01,CAN'T TELL,CAN'T TELL,-0.7583892617449665,0.3030813212642198,,Only 2 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+883404,MAINSTREAM WHITE BREAD,2017-03-06,2017-03-12,LOST MONEY,CAN'T TELL,0.3032258064516129,0.10615046744526857,0.5475920733277913,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+883404,MAINSTREAM WHITE BREAD,2017-03-27,2017-04-02,CAN'T TELL,CAN'T TELL,0.43999999999999995,0.09914671697458577,0.4936275647634829,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+883404,MAINSTREAM WHITE BREAD,2017-04-17,2017-04-23,LOST MONEY,LOST MONEY,0.01333333333333342,0.10607069808017655,0.5469554988860295,The loss is already clear on the promotion days.,CAN'T TELL
+883404,MAINSTREAM WHITE BREAD,2017-06-05,2017-06-11,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+883404,MAINSTREAM WHITE BREAD,2017-10-30,2017-11-05,CAN'T TELL,CAN'T TELL,0.7176470588235293,0.11828658404000858,0.6509512983127903,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+883404,MAINSTREAM WHITE BREAD,2017-11-27,2017-12-03,CAN'T TELL,CAN'T TELL,0.5176470588235293,0.10966198975862507,0.5761434072971474,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+903325,BROCCOLI WHOLE&CROWNS,2017-01-30,2017-02-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+903325,BROCCOLI WHOLE&CROWNS,2017-05-01,2017-05-07,LOST MONEY,CAN'T TELL,0.5789473684210529,0.16201117318435754,1.1740890688259107,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+903325,BROCCOLI WHOLE&CROWNS,2017-05-15,2017-05-21,CAN'T TELL,CAN'T TELL,1.7272727272727275,0.44134078212290506,,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+903325,BROCCOLI WHOLE&CROWNS,2017-06-05,2017-06-11,CAN'T TELL,CAN'T TELL,-0.16746411483253576,1.1102230246251565e-16,4.440892098500626e-16,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+903325,BROCCOLI WHOLE&CROWNS,2017-06-19,2017-06-25,CAN'T TELL,CAN'T TELL,1.2285714285714286,0.4974874371859297,,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+903325,BROCCOLI WHOLE&CROWNS,2017-08-14,2017-08-20,LOST MONEY,LOST MONEY,0.23943661971830976,0.24623115577889443,4.579439252336449,The loss is already clear on the promotion days.,LOST MONEY
+903325,BROCCOLI WHOLE&CROWNS,2017-09-25,2017-10-01,LOST MONEY,LOST MONEY,0.346341463414634,0.16091326196198397,1.1569274269557037,The loss is already clear on the promotion days.,CAN'T TELL
+903325,BROCCOLI WHOLE&CROWNS,2017-10-30,2017-11-05,LOST MONEY,CAN'T TELL,0.5803571428571428,0.16122987820458223,1.161848646658075,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+903325,BROCCOLI WHOLE&CROWNS,2017-12-04,2017-12-10,LOST MONEY,LOST MONEY,0.0,0.2664638984395661,7.945583596214474,The loss is already clear on the promotion days.,LOST MONEY
+908531,CHOCOLATE MILK,2017-02-20,2017-02-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-03-06,2017-03-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-03-20,2017-03-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-04-17,2017-04-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-05-01,2017-05-07,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-05-15,2017-05-21,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-07-31,2017-08-06,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-08-14,2017-08-20,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-09-18,2017-09-24,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-10-02,2017-10-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908531,CHOCOLATE MILK,2017-10-30,2017-11-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+908846,LIMES,2017-12-04,2017-12-10,LOST MONEY,CAN'T TELL,0.39240506329113933,0.15681818181818186,1.095238095238095,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+914190,CREAM CHEESE,2017-01-23,2017-02-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+914190,CREAM CHEESE,2017-09-11,2017-09-24,CAN'T TELL,CAN'T TELL,7.723404255319149,0.4466717951038508,,Only 6 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+916122,CHICKEN BREAST BONELESS,2017-01-16,2017-01-29,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+916122,CHICKEN BREAST BONELESS,2017-02-06,2017-02-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+916122,CHICKEN BREAST BONELESS,2017-02-27,2017-03-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+916122,CHICKEN BREAST BONELESS,2017-03-13,2017-03-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+916122,CHICKEN BREAST BONELESS,2017-03-27,2017-04-02,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+916122,CHICKEN BREAST BONELESS,2017-04-17,2017-04-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+916122,CHICKEN BREAST BONELESS,2017-10-30,2017-11-05,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+923746,EGGS - LARGE,2017-05-01,2017-05-07,LOST MONEY,CAN'T TELL,0.267605633802817,0.1331841909023117,0.7983907018328116,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+923746,EGGS - LARGE,2017-10-09,2017-10-22,CAN'T TELL,CAN'T TELL,4.164772727272728,0.27221122112211227,9.79572446555819,Only 10 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+923746,EGGS - LARGE,2017-11-27,2017-12-10,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+929668,MACARONI & CHEESE DNRS,2017-02-13,2017-02-26,CAN'T TELL,CAN'T TELL,1.159685863874346,0.13043478260869557,0.7692307692307687,Only 9 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+929668,MACARONI & CHEESE DNRS,2017-04-17,2017-04-30,CAN'T TELL,CAN'T TELL,-0.19780219780219788,0.13043478260869557,0.7692307692307687,Only 9 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+929668,MACARONI & CHEESE DNRS,2017-06-05,2017-06-18,CAN'T TELL,CAN'T TELL,0.6653543307086616,0.2753623188405796,11.176470588235246,Only 9 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+929668,MACARONI & CHEESE DNRS,2017-08-14,2017-08-27,CAN'T TELL,CAN'T TELL,2.222222222222222,0.3623188405797101,,Only 9 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+953476,PAPER TOWELS & HOLDERS,2017-03-20,2017-03-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+953476,PAPER TOWELS & HOLDERS,2017-04-17,2017-04-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+953476,PAPER TOWELS & HOLDERS,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,0.9148936170212765,0.10630630630630633,0.5488372093023253,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+961554,CARROTS MINI PEELED,2017-01-23,2017-01-29,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+961554,CARROTS MINI PEELED,2017-02-20,2017-02-26,LOST MONEY,LOST MONEY,1.4864864864864864,0.3867867615079197,,The loss is already clear on the promotion days.,LOST MONEY
+961554,CARROTS MINI PEELED,2017-03-20,2017-03-26,LOST MONEY,LOST MONEY,1.673076923076923,0.38157292845370805,,The loss is already clear on the promotion days.,LOST MONEY
+961554,CARROTS MINI PEELED,2017-05-15,2017-05-21,CAN'T TELL,CAN'T TELL,1.4280936454849495,0.39243659162154465,,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+961554,CARROTS MINI PEELED,2017-06-19,2017-06-25,CAN'T TELL,CAN'T TELL,1.1780821917808217,0.395500725689405,,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
+961554,CARROTS MINI PEELED,2017-07-10,2017-07-23,CAN'T TELL,CAN'T TELL,-0.13580246913580252,0.00486052409129345,0.016468566518688776,Only 5 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+961554,CARROTS MINI PEELED,2017-08-14,2017-08-20,LOST MONEY,LOST MONEY,0.2716763005780347,0.22924877679560995,3.2402093760745734,The loss is already clear on the promotion days.,LOST MONEY
+961554,CARROTS MINI PEELED,2017-09-18,2017-09-24,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+961554,CARROTS MINI PEELED,2017-10-30,2017-11-05,LOST MONEY,LOST MONEY,0.27413127413127425,0.23088849857670635,3.3408114976776737,The loss is already clear on the promotion days.,LOST MONEY
+962568,CELERY,2017-01-23,2017-01-29,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+962568,CELERY,2017-02-20,2017-02-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+962568,CELERY,2017-03-20,2017-03-26,LOST MONEY,LOST MONEY,0.34782608695652173,0.22480620155038766,2.9896907216494824,The loss is already clear on the promotion days.,LOST MONEY
+976998,PAPER TOWELS & HOLDERS,2017-03-20,2017-03-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+976998,PAPER TOWELS & HOLDERS,2017-04-17,2017-04-30,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+976998,PAPER TOWELS & HOLDERS,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,1.494736842105263,0.11857586971265222,0.6535837847195205,"No clear loss on the promotion days, and too little history to check the days after.",CAN'T TELL
+981760,EGGS - X-LARGE,2017-03-13,2017-03-19,CAN'T TELL,CAN'T TELL,1.1649484536082473,0.15095290127573813,1.012786579328203,Only 5 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+981760,EGGS - X-LARGE,2017-09-25,2017-10-01,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+981760,EGGS - X-LARGE,2017-11-06,2017-11-12,CAN'T TELL,CAN'T TELL,1.5751072961373387,0.20216957946477332,2.066530823017123,Only 5 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+986912,PREP FD: SIDE DISHES (HOT),2017-02-06,2017-02-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+986912,PREP FD: SIDE DISHES (HOT),2017-03-06,2017-03-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+986912,PREP FD: SIDE DISHES (HOT),2017-06-19,2017-06-25,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+986912,PREP FD: SIDE DISHES (HOT),2017-08-14,2017-08-27,CAN'T TELL,CAN'T TELL,0.12751677852348986,0.1437838268067495,0.9204157538085289,Only 0 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+986912,PREP FD: SIDE DISHES (HOT),2017-10-23,2017-11-05,CAN'T TELL,CAN'T TELL,0.3235294117647056,0.10810418481191153,0.5633483184922619,Only 0 separate no-promotion periods to test on; at least 12 are needed. Add more sales history.,CAN'T TELL
+994928,EGGS - MEDIUM,2017-03-06,2017-03-19,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+994928,EGGS - MEDIUM,2017-04-03,2017-04-09,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+994928,EGGS - MEDIUM,2017-05-01,2017-05-07,LOST MONEY,LOST MONEY,9.64935064935065,0.5578217608391107,,The loss is already clear on the promotion days.,LOST MONEY
+995242,FLUID MILK WHITE ONLY,2017-02-20,2017-02-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-03-06,2017-03-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-03-20,2017-03-26,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-04-17,2017-04-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-05-01,2017-05-07,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-05-15,2017-05-21,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-06-12,2017-06-25,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-07-17,2017-07-23,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-07-31,2017-08-06,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-08-14,2017-08-20,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-09-18,2017-09-24,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-10-02,2017-10-15,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995242,FLUID MILK WHITE ONLY,2017-10-30,2017-11-12,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995785,PEPPERS GREEN BELL,2017-04-17,2017-04-23,LOST MONEY,LOST MONEY,0.5297805642633229,0.36708860759493667,,The loss is already clear on the promotion days.,LOST MONEY
+995785,PEPPERS GREEN BELL,2017-07-10,2017-07-16,CAN'T TELL,CAN'T TELL,,,,Not enough normal weeks before the promotion (need 4 in the last 13).,CAN'T TELL
+995785,PEPPERS GREEN BELL,2017-12-11,2017-12-17,CAN'T TELL,CAN'T TELL,0.7142857142857144,0.3670886075949368,,"The promotion overlaps a holiday or other unusual day, so its effect cannot be separated.",CAN'T TELL
